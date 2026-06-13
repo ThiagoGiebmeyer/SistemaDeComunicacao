@@ -1,0 +1,7 @@
+{
+  "owner": "Alice",
+  "email": "alice@example.com",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4zthTHqe032QOsvUyCYQoi3hnFoTzus5KRWWVAmBLf0zAeozKO3z4kDn3I8L213nxQIM5gfFa/GjEojh1Tgu0p4JIHHH3wYXFC2xkRinBz+XzUub51aDR7VSJ8qaIPkynOw/VaJMfzNLvGzlu8Pn7rdr5cf5IcYNVtVn4E37+TKAzP0I7f3KMPPiHKXn8jQzalYwBcLy/8yNwyORKK/is5jkHZ0r1yGdj0L3iVh65I7zAjZleGvHD1vG2QEDDN4LilCVm7KQR+X5U49XOwEV7w2NjPQ9RK7tXbcmDxRkx/fHdvunooP7JGZZtKObkK/e3uUua0x7hy4MXKVjzSPTIwIDAQAB",
+  "issuer": "UTFPR Certification Authority",
+  "validUntil": "2027-12-31"
+}
